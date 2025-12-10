@@ -90,7 +90,7 @@ async def log_requests(request: Request, call_next):
 # GET contacts
 @app.get("/contacts")
 def list_contacts(service: contactService = Depends(get_contact_service)):
-    return service.getcontacts()
+    return service.getContacts()
 
 # GET specific contact
 @app.get("/contacts/{contact_id}")
